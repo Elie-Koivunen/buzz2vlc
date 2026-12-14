@@ -23,5 +23,4 @@ The first numbered release, and the first with ready-to-run packages for Windows
   self-test, the GUI opening, a full install and uninstall on Windows and on five Linux
   distributions) and publishes them as a GitHub Release.
 
-Earlier, unnumbered versions are archived in the
-[vibe repository](https://github.com/Elie-Koivunen/vibe/tree/main/buzz2vlc/archive).
+Earlier, unnumbered versions are no longer published.

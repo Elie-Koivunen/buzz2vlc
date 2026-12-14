@@ -62,8 +62,8 @@ a temporary folder, starts the installed program and uninstalls it.
 
 1. **Version:** set `__version__` in `buzz2vlc.py` and add a `## <version> – <date>` section to
    `CHANGELOG.md` (it becomes the release notes).
-2. **Archive the version being replaced** in the vibe repository's `buzz2vlc/archive/`, as its
-   README there describes (`git archive` of the current release tag). Nothing there is removed.
+2. **Check that the version being replaced has its git tag here.** The tag keeps its source, so no
+   other copy is needed. Don't use the vibe repository: it's closed.
 3. **Check:** `python buzz2vlc.py --selftest` (CI's `selftest.yml` runs it on every push), and
    optionally a manual run of the release workflow (*Actions -> release -> Run workflow*): it
    builds and tests all four packages without publishing and keeps them as workflow artifacts

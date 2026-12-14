@@ -8,11 +8,6 @@ Buzz controller. A big red buzzer button can trigger a horn sound effect
 (short press) and play/pause (long press); the other buttons are instant
 transport controls per player.
 
-> **Own repository since 2026-10-12.** buzz2vlc used to live in
-> [Elie-Koivunen/vibe](https://github.com/Elie-Koivunen/vibe) as `vibe/buzz2vlc/`. This
-> repository holds the latest version; earlier versions and the full history are archived in
-> vibe under [`buzz2vlc/archive/`](https://github.com/Elie-Koivunen/vibe/tree/main/buzz2vlc/archive).
-
 ## Screenshots
 
 The GUI (`buzz2vlc_gui.py`) has three tabs. Data shown below is a demo
@@ -464,5 +459,3 @@ In short (the license text is what counts):
   event or venue, or building it into a product or service you sell. For a commercial license,
   contact the author through [GitHub](https://github.com/Elie-Koivunen).
 
-The frozen copy that stays in [vibe](https://github.com/Elie-Koivunen/vibe/tree/main/buzz2vlc)
-keeps the terms it was published under there.

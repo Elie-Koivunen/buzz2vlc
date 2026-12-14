@@ -5,10 +5,8 @@ control), with the reasoning (the "why") that isn't visible from the code
 alone. It holds enough detail to rebuild the program from scratch.
 
 **Code:** [Elie-Koivunen/buzz2vlc](https://github.com/Elie-Koivunen/buzz2vlc),
-its own repository since 2026-10-12 (before that `vibe/buzz2vlc/` in
-Elie-Koivunen/vibe). The repository holds the latest version; earlier
-versions and the repository history up to 2026-10-15 are archived in vibe
-under `buzz2vlc/archive/`.
+its own repository since 2026-10-12. The source of every released version
+stays there under its git tag; earlier versions are no longer published.
 
 Every behaviour described here was **verified live against real installed
 VLC on Windows**, not just written and assumed correct. Much of the value
@@ -136,8 +134,7 @@ portable tar.gz. The design decisions:
   and the Linux installer in fresh Debian, Ubuntu, Fedora, openSUSE and
   Arch containers. Built on ubuntu-22.04 so the Linux packages run on
   glibc 2.35 and newer.
-- **The release routine** (version, archive the previous version in
-  vibe, check, commit, tag) is written down in `packaging/README.md`.
+- **The release routine** (version, check, commit, tag) is written down in `packaging/README.md`.
 
 ## Config schema (`~/.buzz2vlc.json`, override via `BUZZ2VLC_CONFIG`)
 
@@ -552,10 +549,9 @@ to a `.log`/`.txt` file; **Clear** empties it.
   from inside the same script after mainloop returns.
 - **Archive the code before starting a new set of changes**, not just
   at the end, a rule made after the incident below. Before the move to
-  git it was a timestamped zip of the project folder. Now the version
-  being replaced is exported with `git archive` into vibe's
-  `buzz2vlc/archive/` before the new one is released (the policy is in
-  that folder's README); nothing there is ever removed.
+  git it was a timestamped zip of the project folder. Now every released
+  version keeps its git tag in this repository; a tag is never moved or
+  deleted.
 - **Never delete or overwrite `~/.buzz2vlc.json` (or any file that could
   hold real, unsaved-elsewhere data) without copying it aside first --
   no exceptions, not even "it's probably just test data."** A routine
